@@ -1,6 +1,6 @@
 cask "notchisland" do
-  version "0.3.0"
-  sha256 "6a3e20b7abeebaa4698bb56bb5804e7b5cba38d454ce6cac3f41aa0640d0099f"
+  version "0.3.1"
+  sha256 "28c7c19668ba00318d9a635d15f03f70f5d4c64277ee4a59249a3482f8af830b"
 
   url "https://github.com/kav-sw19/notch-island/releases/download/v#{version}/NotchIsland.dmg"
   name "NotchIsland"
