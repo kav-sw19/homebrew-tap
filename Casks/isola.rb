@@ -1,6 +1,6 @@
 cask "isola" do
-  version "0.5.4"
-  sha256 "73c0e15eb1084545c6d692e4bd6211187d4fa3d9674c97b2091903ac73bad1c0"
+  version "0.6.0"
+  sha256 "b20d9f4e96f3ee22cf781d83d02242760bfe0aaea44a9f8990785121a18511f6"
 
   url "https://github.com/kav-sw19/isola/releases/download/v#{version}/Isola.dmg"
   name "Isola"
