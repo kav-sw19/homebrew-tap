@@ -1,6 +1,6 @@
 cask "isola" do
-  version "0.7.3"
-  sha256 "cfb2163a6823ace16f2658904541c7c8c29a57e56414dd9278686f9e54c5ba99"
+  version "0.8.0"
+  sha256 "bd2b0f683c88967ffba84f091a62aaf7c95298c8f27795f3c0a29bb7197b2faf"
 
   url "https://github.com/kav-sw19/isola/releases/download/v#{version}/Isola.dmg"
   name "Isola"
@@ -27,7 +27,7 @@ cask "isola" do
   ]
 
   caveats <<~EOS
-    Isola is ad-hoc signed and not notarised by Apple. If macOS can't verify it,
+    Isola is signed with its own certificate, not notarised by Apple. If macOS can't verify it,
     open it once, then choose System Settings > Privacy & Security > Open Anyway.
     It updates itself; brew upgrade isn't needed.
   EOS
