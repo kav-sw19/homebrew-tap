@@ -6,6 +6,8 @@ Homebrew formulae and casks for:
 - [**Dōkutsu**](https://github.com/kav-sw19/dokutsu) (formerly Isola): a free, open-source notch app for macOS, with music, meetings, files, timers and more.
 
 ```sh
+brew tap kav-sw19/tap
+brew trust kav-sw19/tap   # Homebrew 7 asks before loading formulae and casks from other taps
 brew install kav-sw19/tap/whosup
 brew install --cask kav-sw19/tap/dokutsu
 ```
