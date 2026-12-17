@@ -1,11 +1,12 @@
-cask "isola" do
+cask "dokutsu" do
   version "0.8.0"
   sha256 "bd2b0f683c88967ffba84f091a62aaf7c95298c8f27795f3c0a29bb7197b2faf"
 
-  url "https://github.com/kav-sw19/isola/releases/download/v#{version}/Isola.dmg"
+  url "https://github.com/kav-sw19/dokutsu/releases/download/v#{version}/Dokutsu.dmg"
+  name "Dōkutsu"
   name "Isola"
-  desc "Free, open-source notch app for music, meetings, files and timers"
-  homepage "https://github.com/kav-sw19/isola"
+  desc "Free, open-source notch app for music, files, clipboard and timers"
+  homepage "https://kav-sw19.github.io/dokutsu/"
 
   livecheck do
     url :url
@@ -15,11 +16,12 @@ cask "isola" do
   auto_updates true
   depends_on macos: :sonoma
 
-  app "Isola.app"
+  app "Dokutsu.app"
 
   uninstall quit: "com.kav.isola"
 
   zap trash: [
+    "~/Library/Application Support/Dokutsu",
     "~/Library/Application Support/Isola",
     "~/Library/Caches/com.kav.isola",
     "~/Library/HTTPStorages/com.kav.isola",
@@ -27,8 +29,9 @@ cask "isola" do
   ]
 
   caveats <<~EOS
-    Isola is signed with its own certificate, not notarised by Apple. If macOS can't verify it,
-    open it once, then choose System Settings > Privacy & Security > Open Anyway.
+    Dōkutsu (formerly Isola) is signed with its own certificate, not notarised by Apple.
+    If macOS can't verify it, open it once, then choose
+    System Settings > Privacy & Security > Open Anyway.
     It updates itself; brew upgrade isn't needed.
   EOS
 end
