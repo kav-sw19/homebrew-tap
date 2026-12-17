@@ -1,6 +1,6 @@
 cask "dokutsu" do
-  version "0.8.0"
-  sha256 "bd2b0f683c88967ffba84f091a62aaf7c95298c8f27795f3c0a29bb7197b2faf"
+  version "0.9.0"
+  sha256 "925f2c7b3fda0ada40ec3a32a74dd802b99f264b8db1cfc1563786f46fd3731c"
 
   url "https://github.com/kav-sw19/dokutsu/releases/download/v#{version}/Dokutsu.dmg"
   name "Dōkutsu"
